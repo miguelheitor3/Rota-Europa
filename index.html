@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f1">
+  <meta name="description" content="Um ponto de partida em português para brasileiros explorarem caminhos de imigração na Europa, com fontes oficiais e próximos passos claros.">
+  <title>Rota Europa — seu próximo capítulo começa aqui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Rota Europa, início">
+      <span class="brand-mark" aria-hidden="true">↗</span>
+      <span>rota<span class="brand-accent">europa</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#explorar">Explorar países</a>
+      <a href="#passos">Como funciona</a>
+      <a href="#fontes">Fontes oficiais</a>
+    </nav>
+    <a class="nav-cta" href="#explorar">Encontrar meu caminho <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> FEITO PARA BRASILEIROS, DE PONTA A PONTA</div>
+        <h1>Seu próximo capítulo<br>pode ser <span class="headline-highlight">na Europa.</span></h1>
+        <p class="hero-lede">Entenda os caminhos para morar, trabalhar ou estudar em cada país — em português claro, com os próximos passos no lugar certo.</p>
+        <a class="button button-dark" href="#explorar">Descobrir possibilidades <span aria-hidden="true">↘</span></a>
+        <div class="hero-note"><span class="note-icon">✳</span><span>Informação organizada para você começar<br>com mais clareza e menos abas abertas.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de uma viagem do Brasil para a Europa">
+        <div class="art-sun"></div>
+        <div class="route-line"></div>
+        <span class="route-pin pin-br">BR</span><span class="route-pin pin-eu">EU</span>
+        <div class="postcard postcard-back"></div>
+        <div class="postcard postcard-front">
+          <div class="postcard-sky"><span class="cloud cloud-one"></span><span class="cloud cloud-two"></span></div>
+          <div class="postcard-hills hill-back"></div><div class="postcard-hills hill-front"></div>
+          <div class="postcard-ground"></div>
+          <div class="landmark landmark-one"><i></i><i></i><i></i><i></i></div>
+          <div class="landmark landmark-two"><i></i><i></i><i></i></div>
+          <div class="postcard-person"><span class="person-head"></span><span class="person-body"></span><span class="person-bag"></span></div>
+          <div class="postcard-stamp">OLÁ,<br>EUROPA!</div>
+        </div>
+        <div class="floating-tag tag-left"><span>🌿</span><span>Um lugar<br>para chamar de seu</span></div>
+        <div class="floating-tag tag-right"><span class="tag-stars">✦</span><span>27 países<br>para explorar</span></div>
+        <span class="art-sparkle sparkle-one">✳</span><span class="art-sparkle sparkle-two">✦</span>
+      </div>
+      <div class="hero-bottom"><span>UMA JORNADA, MUITOS CAMINHOS</span><span class="bottom-line"></span><span>COMECE PELO QUE FAZ SENTIDO PRA VOCÊ <b>↓</b></span></div>
+    </section>
+
+    <section class="explore section-wrap" id="explorar">
+      <div class="section-heading">
+        <div><div class="eyebrow">A EUROPA DO SEU JEITO</div><h2>Por onde você<br><span class="serif-accent">quer começar?</span></h2></div>
+        <p>Cada história começa de um jeito. Escolha um país ou conte o que você está buscando — a gente organiza os primeiros caminhos.</p>
+      </div>
+      <div class="explore-panel">
+        <div class="panel-intro"><span class="step-number">01</span><div><h3>Qual é o seu plano?</h3><p>Escolha um objetivo para ver caminhos comuns.</p></div></div>
+        <div class="goal-tabs" role="group" aria-label="Filtrar por objetivo">
+          <button class="goal-tab active" data-goal="todos"><span>✦</span> Quero explorar</button>
+          <button class="goal-tab" data-goal="trabalho"><span>↗</span> Trabalhar</button>
+          <button class="goal-tab" data-goal="estudo"><span>◎</span> Estudar</button>
+          <button class="goal-tab" data-goal="familia"><span>♡</span> Reunir a família</button>
+          <button class="goal-tab" data-goal="empreender"><span>✳</span> Empreender</button>
+        </div>
+        <div class="country-select-row">
+          <label for="country-select"><span class="step-number">02</span><span><b>Tem algum país em mente?</b><small>Escolha um país para personalizar sua busca.</small></span></label>
+          <div class="country-search-wrap"><span aria-hidden="true">⌕</span><input id="country-search" type="search" placeholder="Digite um país..." autocomplete="off" aria-label="Buscar país"><div id="country-suggestions" class="country-suggestions" role="listbox"></div></div><div class="select-wrap"><span aria-hidden="true">⌖</span><select id="country-select"><option value="todos">Todos os países</option></select><span class="select-chevron">⌄</span></div>
+        </div>
+        <div class="results-meta"><span id="results-count">Caminhos para começar</span><button id="clear-filters" class="text-button">Limpar filtros <span>↺</span></button></div>
+        <div id="pathway-grid" class="pathway-grid" aria-live="polite"></div>
+        <div class="panel-footnote"><span>✳</span> Os caminhos são um ponto de partida. Requisitos variam conforme seu perfil e podem mudar.</div>
+      </div>
+    </section>
+
+    <section class="country-section section-wrap">
+      <div class="country-heading"><div><div class="eyebrow">UM CONTINENTE DE POSSIBILIDADES</div><h2>Encontre seu <span class="serif-accent">lugar.</span></h2></div><a href="#explorar" class="inline-link">Ver todos os países <span>↗</span></a></div>
+      <div class="country-strip" id="country-strip"></div>
+      <p class="country-disclaimer">Começamos pelos países da União Europeia. O Reino Unido e outros destinos europeus poderão ser adicionados em uma próxima etapa.</p>
+    </section>
+
+    <section class="steps-section" id="passos">
+      <div class="section-wrap steps-inner">
+        <div class="steps-copy"><div class="eyebrow eyebrow-light">SEM COMPLICAÇÃO DESNECESSÁRIA</div><h2>Informação boa<br>abre <span>caminhos.</span></h2><p>Você não precisa entender tudo de uma vez. Comece pelo seu objetivo e avance com informação clara, fonte confiável e passos possíveis.</p><a class="button button-light" href="#explorar">Começar a explorar <span>↗</span></a></div>
+        <div class="steps-list">
+          <article class="step-card"><span class="step-card-number">01</span><div><h3>Escolha o seu destino</h3><p>Veja os países e encontre aquele que combina com seus planos.</p></div><span class="step-card-icon">⌖</span></article>
+          <article class="step-card"><span class="step-card-number">02</span><div><h3>Explore os caminhos</h3><p>Compare possibilidades por trabalho, estudo, família ou negócio.</p></div><span class="step-card-icon">↗</span></article>
+          <article class="step-card"><span class="step-card-number">03</span><div><h3>Confirme nos canais oficiais</h3><p>Confira requisitos e procedimentos na autoridade responsável.</p></div><span class="step-card-icon">✓</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources-section section-wrap" id="fontes">
+      <div class="sources-badge">✳</div><div class="sources-copy"><div class="eyebrow">INFORMAÇÃO COM CAMINHO DE VOLTA</div><h2>Sempre perto da <span class="serif-accent">fonte.</span></h2><p>Reunimos e simplificamos a navegação. A decisão final e os requisitos atualizados são sempre confirmados nos canais oficiais de cada país.</p></div><a class="button button-outline" href="https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal_en" target="_blank" rel="noreferrer">Conhecer o portal da UE <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">↗</span><span>rota<span class="brand-accent">europa</span></span></a><span>Um primeiro mapa para uma grande jornada.</span><span class="footer-right">Feito com carinho para brasileiros <b>♡</b></span></footer>
+  <dialog id="pathway-dialog" class="pathway-dialog"><button class="dialog-close" aria-label="Fechar">×</button><div id="dialog-content"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
