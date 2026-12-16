@@ -79,7 +79,7 @@ function flagMarkup(id){
  bg:'<path fill="#fff" d="M0 0h36v8H0z"/><path fill="#00966e" d="M0 8h36v8H0z"/><path fill="#d62612" d="M0 16h36v8H0z"/>',
  cy:'<path fill="#fff" d="M0 0h36v24H0z"/><path fill="#d57800" d="M14 8c2-3 5-2 7-1-2 3-4 5-7 6-2 1-3 0-2-2z"/>'
  };
- const body=id==='eu'?'<circle cx="18" cy="12" r="12" fill="#164194"/><text x="18" y="16" text-anchor="middle" font-size="9" fill="#ffcc00">✦</text>':flags[id]||'<rect width="36" height="24" fill="#ddd"/>';
+ const star='M0-1.6L.45-.5L1.6-.5L.7.2L1 1.4L0 .7L-1 1.4L-.7.2L-1.6-.5L-.45-.5Z'; const stars=Array.from({length:12},(_,i)=>{const a=(i*30-90)*Math.PI/180;return '<path d="'+star+'" transform="translate('+ (18+7.5*Math.cos(a)).toFixed(2)+' '+(12+7.5*Math.sin(a)).toFixed(2)+')" fill="#ffcc00"/>';}).join(''); const body=id==='eu'?'<circle cx="18" cy="12" r="12" fill="#164194"/><g>'+stars+'</g>':flags[id]||'<rect width="36" height="24" fill="#ddd"/>';
  return '<svg class="flag-art" viewBox="0 0 36 24" aria-hidden="true" focusable="false">'+body+'<rect x=".5" y=".5" width="35" height="23" rx="2" fill="none" stroke="#1b2e2a" stroke-opacity=".12"/></svg>';
 }
 const countrySelect = document.querySelector('#country-select');
